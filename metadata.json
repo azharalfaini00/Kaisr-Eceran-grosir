@@ -1,0 +1,6 @@
+{
+  "name": "Kasir Eceran dan Grosir",
+  "description": "Aplikasi kasir (POS) modern, simpel, dan profesional untuk transaksi eceran dan grosir dengan deteksi harga grosir otomatis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
